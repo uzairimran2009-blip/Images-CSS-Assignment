@@ -1,0 +1,45 @@
+
+body{
+    background-color: rgb(220, 216, 206);
+}
+h1{
+    margin:auto;
+    color: rgb(129, 147, 151);
+    background-color: rgb(244, 244, 244);
+    text-align: center;
+    border:12px solid rgb(127, 137, 133);
+    width: 333px;
+    padding-bottom: 22px;
+    padding-top: 22px;
+    font-size: 30px;
+}
+.head{
+    margin-top: 40px;
+}
+#para{
+    color: rgb(102, 85, 68);
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 0px;
+}
+.img{
+    width: 180px;
+    float: left;
+    background-color: rgb(231, 227, 216);
+    margin: 40px 20px 13px 0px;
+    text-align: center;
+    padding: 9px;
+    padding-bottom: 0px;
+}
+.mainContainer{
+    width: 49%;
+    margin: auto;
+}
+.img p{
+    color: rgb(139, 85, 68);
+    margin: 0px;
+    background-image: url("images.com/icon.png");
+    background-repeat: no-repeat;
+    text-align: left;
+    padding-left: 20px;
+}
